@@ -1211,5 +1211,37 @@
         "link": "https://images.static-bluray.com/movies/covers/382625_large.jpg?t=1791900342"
       }
     ]
+  },
+  {
+    "id": "crash-test-cd",
+    "name": "Crash Test",
+    "type": "Music",
+    "format": "CD",
+    "condition": "CIB",
+    "date_added": "2026-11-27",
+    "thumbnail_image_id": 0,
+    "images": [
+      {
+        "id": 0,
+        "type": "external",
+        "link": "https://assets.diggersfactory.com/projects/1ed3e4e4-8df5-484a-9fe4-59d82239ccdf/images/30ff6f07-bd05-412d-9c6d-a2c67f88c1f6.webp"
+      }
+    ]
+  },
+  {
+    "id": "crash-test-vinyl",
+    "name": "Crash Test",
+    "type": "Music",
+    "format": "Vinyl",
+    "condition": "CIB",
+    "date_added": "2026-11-27",
+    "thumbnail_image_id": 0,
+    "images": [
+      {
+        "id": 0,
+        "type": "external",
+        "link": "https://assets.diggersfactory.com/projects/942afa2e-3df2-4930-8dfd-60aa91076640/preview.png"
+      }
+    ]
   }
 ]
