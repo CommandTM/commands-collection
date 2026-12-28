@@ -1259,5 +1259,133 @@
         "link": "https://images.static-bluray.com/movies/covers/71877_large.jpg?t=1369989503"
       }
     ]
+  },
+  {
+    "id": "bullet-train",
+    "name": "Bullet Train",
+    "type": "Movie",
+    "format": "4K UHD Blu-Ray",
+    "condition": "CIB",
+    "date_added": "2026-12-25",
+    "thumbnail_image_id": 0,
+    "images": [
+      {
+        "id": 0,
+        "type": "external",
+        "link": "https://images.static-bluray.com/movies/covers/312550_large.jpg?t=1662499833"
+      }
+    ]
+  },
+  {
+    "id": "the-truman-show",
+    "name": "The Truman Show",
+    "type": "Movie",
+    "format": "4K UHD Blu-Ray",
+    "condition": "CIB",
+    "date_added": "2026-12-25",
+    "thumbnail_image_id": 0,
+    "images": [
+      {
+        "id": 0,
+        "type": "external",
+        "link": "https://images.static-bluray.com/movies/covers/336821_large.jpg?t=1682362903"
+      }
+    ]
+  },
+  {
+    "id": "weapons",
+    "name": "Weapons",
+    "type": "Movie",
+    "format": "Blu-Ray",
+    "condition": "CIB",
+    "date_added": "2026-12-28",
+    "thumbnail_image_id": 0,
+    "images": [
+      {
+        "id": 0,
+        "type": "external",
+        "link": "https://images.static-bluray.com/movies/covers/394626_large.jpg?t=1757122178"
+      }
+    ]
+  },
+  {
+    "id": "sinners",
+    "name": "Sinners",
+    "type": "Movie",
+    "format": "Blu-Ray",
+    "condition": "CIB",
+    "date_added": "2026-12-28",
+    "thumbnail_image_id": 0,
+    "images": [
+      {
+        "id": 0,
+        "type": "external",
+        "link": "https://images.static-bluray.com/movies/covers/386649_large.jpg?t=1748482341"
+      }
+    ]
+  },
+  {
+    "id": "scott-pilgrim-takes-off",
+    "name": "Scott Pilgrim Takes Off",
+    "type": "TV Show",
+    "format": "Blu-Ray",
+    "condition": "CIB",
+    "date_added": "2026-12-25",
+    "thumbnail_image_id": 0,
+    "images": [
+      {
+        "id": 0,
+        "type": "external",
+        "link": "https://images.static-bluray.com/movies/covers/398312_large.jpg?t=1759543142"
+      }
+    ]
+  },
+  {
+    "id": "bocchi-the-rock",
+    "name": "Bocchi The Rock!",
+    "type": "TV Show",
+    "format": "Blu-Ray",
+    "condition": "CIB",
+    "date_added": "2026-12-25",
+    "thumbnail_image_id": 0,
+    "images": [
+      {
+        "id": 0,
+        "type": "external",
+        "link": "https://images.static-bluray.com/movies/covers/330345_large.jpg?t=1697634860"
+      }
+    ]
+  },
+  {
+    "id": "chainsaw-man",
+    "name": "Chainsaw Man",
+    "type": "TV Show",
+    "format": "Blu-Ray",
+    "condition": "CIB",
+    "date_added": "2026-12-25",
+    "thumbnail_image_id": 0,
+    "images": [
+      {
+        "id": 0,
+        "type": "external",
+        "link": "https://images.static-bluray.com/movies/covers/333459_slip.jpg?t=1745988968"
+      }
+    ]
+  },
+  {
+    "id": "twin-peaks-from-z-to-a",
+    "name": "Twin Peaks From Z To A",
+    "type": "TV Show",
+    "format": "Blu-Ray",
+    "condition": "CIB",
+    "date_added": "2026-12-28",
+    "thumbnail_image_id": 0,
+    "images": [
+      {
+        "id": 0,
+        "type": "external",
+        "link": "https://images.static-bluray.com/movies/covers/377499_large.jpg?t=1733756823"
+      }
+    ]
   }
 ]
