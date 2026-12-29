@@ -1387,5 +1387,21 @@
         "link": "https://images.static-bluray.com/movies/covers/377499_large.jpg?t=1733756823"
       }
     ]
+  },
+  {
+    "id": "resident-evil",
+    "name": "Resident Evil",
+    "type": "Movie",
+    "format": "Blu-Ray",
+    "condition": "CIB",
+    "date_added": "2026-12-29",
+    "thumbnail_image_id": 0,
+    "images": [
+      {
+        "id": 0,
+        "type": "external",
+        "link": "https://images.static-bluray.com/movies/covers/421448_large.jpg?t=1793682191"
+      }
+    ]
   }
 ]
